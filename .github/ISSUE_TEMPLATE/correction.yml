@@ -1,0 +1,33 @@
+name: Correction
+description: Report a technical error, outdated information, or a broken link.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The chapter and section, or the page URL.
+      placeholder: "ProviderAPIConcerns 04, Section 2"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the text and explain the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to documentation, specifications, or papers that support the correction.
+    validations:
+      required: false

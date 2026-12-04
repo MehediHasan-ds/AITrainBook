@@ -1,0 +1,26 @@
+name: Topic suggestion
+description: Suggest a new topic or chapter for the book.
+title: "[Topic] "
+labels: ["topic-suggestion"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: "Evaluating RAG systems in production"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs in the book
+      description: What problem does it help engineers solve in production?
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Possible outline
+      description: Optional. The concerns and solutions the chapter could cover.
+    validations:
+      required: false

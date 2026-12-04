@@ -1,0 +1,32 @@
+name: Collaboration request
+description: Propose a larger contribution, such as a new chapter or topic.
+title: "[Collaboration] "
+labels: ["collaboration"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like to contribute
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: Your background
+      description: Your experience with the subject, so we can plan the work together.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and timeline
+      description: How large is the contribution, and when do you expect to work on it?
+    validations:
+      required: false
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: I have read CONTRIBUTING.md and agree to follow the writing style and the Code of Conduct.
+          required: true

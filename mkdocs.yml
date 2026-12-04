@@ -1,0 +1,63 @@
+site_name: AI TrainBook
+site_description: A practical book on building, deploying, and running AI systems in production.
+site_url: https://mehedihasan-ds.github.io/AITrainBook/
+repo_url: https://github.com/MehediHasan-ds/AITrainBook
+repo_name: MehediHasan-ds/AITrainBook
+edit_uri: edit/main/docs/
+copyright: Text licensed under CC BY 4.0 · Code examples licensed under MIT
+
+theme:
+  name: material
+  custom_dir: overrides
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+
+nav:
+  - Home: index.md
+  - Provider API Concerns:
+      - ProviderAPIConcerns/README.md
+      - "00 · The Concerns": ProviderAPIConcerns/00-TheConcerns.md
+      - "01 · Behavioral Consistency": ProviderAPIConcerns/01-BehavioralConsistency.md
+      - "02 · Caching and Prompt Layout": ProviderAPIConcerns/02-CachingAndPromptLayout.md
+      - "03 · Latency and Scheduling": ProviderAPIConcerns/03-LatencyAndScheduling.md
+      - "04 · Reliable Execution": ProviderAPIConcerns/04-ReliableExecution.md
+      - "05 · Context and Tokens": ProviderAPIConcerns/05-ContextAndTokens.md
+      - "06 · Tools and Structured Output": ProviderAPIConcerns/06-ToolsAndStructuredOutput.md
+      - "07 · Provider Resilience": ProviderAPIConcerns/07-ProviderResilience.md
+      - "08 · Agent Orchestration": ProviderAPIConcerns/08-AgentOrchestration.md
+      - "09 · Cost Control": ProviderAPIConcerns/09-CostControl.md
+      - "10 · Security and Privacy": ProviderAPIConcerns/10-SecurityAndPrivacy.md
+  - My Used Agent Skills:
+      - MyUsedAgentSkills/README.md
+      - "00 · The Skill List": MyUsedAgentSkills/00-SkillList.md
+      - "01 · Why I Use Each Skill": MyUsedAgentSkills/01-WhyIUseEachSkill.md
+  - Contributing: contributing.md
